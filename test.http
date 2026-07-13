@@ -1,0 +1,9 @@
+### 🚀 Test Register User (POST Request)
+POST http://localhost:5000/api/v1/auth/register
+Content-Type: application/json
+
+{
+    "name": "Test User",
+    "email": "testuser@gmail.com",
+    "password": "password123"
+}
